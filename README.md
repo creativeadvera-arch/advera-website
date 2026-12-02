@@ -1,6 +1,6 @@
 # Advera Creative website
 
-Official public website: https://advera-creative.onrender.com/
+Official public website: https://advera-website.onrender.com/ (Render static site service `advera-website`, auto-deploys on every commit to `main`)
 
 Source: a simple static HTML/CSS site with no build dependencies. The homepage (`index.html`) uses `assets/advera.css` and `assets/advera.js` (vanilla JS; optional Lenis smooth scroll from unpkg) for its interactive ad lab, TikTok-style phone feed, scroll-driven concept gallery and motion effects. Everything degrades gracefully with `prefers-reduced-motion`. Public design examples are explicitly speculative; don't claim past client results.
 
@@ -23,7 +23,7 @@ Git branch: `main`
 Build command: `echo 'Static site ready'`
 Publish directory: `.`
 
-**Important:** This service was initially created from the public GitHub repository URL, not a Render-connected Git provider credential. Consequently the service may report `autoDeploy: yes` yet not detect new commits. After changing files, manually deploy the latest commit using Render's dashboard until GitHub is connected *inside Render*.
+GitHub is connected inside Render (Git credentials: the creativeadvera-arch account) and Auto-Deploy is set to **On Commit**, so merges to `main` go live automatically. If a change doesn't appear, open the service in Render and use **Manual Deploy → Deploy latest commit**.
 
 To enable GitHub auto-deploy: in Render Account Settings, add GitHub to Git Deployment Credentials, grant the Render GitHub application repository access to `creativeadvera-arch/advera-website`, and ensure the service's Git Credentials/Auto-Deploy setting uses that connection. Verify success with an actual test commit and a corresponding new Render deployment; don't presume a setting alone proves it works.
 

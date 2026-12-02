@@ -13,4 +13,4 @@ Change rules approved for this fictional sample:
 
 This demonstrates a repeatable output-and-audit workflow. An actual A$49 cleanup is scoped to at most 300 structured rows and 6 columns of existing client-approved source data, with exact-duplicate definitions agreed before production. No customer personally identifying data or sensitive business files should be emailed until access, permissions, and data handling are agreed.
 
-Advera Creative | creativeadvera@gmail.com | https://advera-creative.onrender.com/quick-fixes.html
+Advera Creative | creativeadvera@gmail.com | https://advera-website.onrender.com/quick-fixes.html
