@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: advera-creative
+    name: advera-website
     runtime: static
     buildCommand: echo 'Static website ready'
     staticPublishPath: .
