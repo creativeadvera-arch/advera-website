@@ -2,7 +2,7 @@
 
 Official public website: https://advera-creative.onrender.com/
 
-Source: a simple static HTML/CSS site with no build dependencies. Public design examples are explicitly speculative; don't claim past client results.
+Source: a simple static HTML/CSS site with no build dependencies. The homepage (`index.html`) uses `assets/advera.css` and `assets/advera.js` (vanilla JS; optional Lenis smooth scroll from unpkg) for its interactive ad lab, TikTok-style phone feed, scroll-driven concept gallery and motion effects. Everything degrades gracefully with `prefers-reduced-motion`. Public design examples are explicitly speculative; don't claim past client results.
 
 
 ## Digital Excel templates
